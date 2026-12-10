@@ -11,3 +11,5 @@ youtube.com###comment-teaser
 youtube.com###sponsor-button
 youtube.com###purchase-button
 youtube.com###ticket-shelf
+
+youtube.com##ytd-comments
