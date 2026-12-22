@@ -22,3 +22,4 @@ thepeterboroughexaminer.com##.google-link
 thepeterboroughexaminer.com##.tnt-section-shopping-and-services
 thepeterboroughexaminer.com###tncms-region-article_bottom_content
 thepeterboroughexaminer.com###tncms-region-article_container_bottom
+thepeterboroughexaminer.com##.cityspark-business
