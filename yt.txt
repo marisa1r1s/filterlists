@@ -15,3 +15,4 @@ youtube.com###actions
 youtube.com###sponsor-button
 youtube.com###purchase-button
 youtube.com###ticket-shelf
+youtube.com###teaser-carousel
