@@ -17,3 +17,4 @@ thepeterboroughexaminer.com##.comment-indicator
 thepeterboroughexaminer.com##.card-comment-count
 thepeterboroughexaminer.com###comments-container
 thepeterboroughexaminer.com##.epaper-link
+thepeterboroughexaminer.com##.tnt-section-shopping-and-services
