@@ -5,6 +5,8 @@ www.facebook.com##div[aria-label^="Comment by"]
 www.facebook.com##div[aria-label^="Comment on"]
 www.facebook.com##div[aria-label^="Reply by"]
 www.facebook.com##div[aria-label^="Share"]
+www.facebook.com##div[aria-label^="React"]
+
 www.facebook.com##div:has-text(/^Comments$/)
 www.facebook.com##form[role="presentation"]
 
