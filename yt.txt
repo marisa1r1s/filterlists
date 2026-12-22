@@ -1,15 +1,17 @@
+! Comments
 youtube.com###comments
-
-! Removes all annotations in videos
-||youtube.com/annotations_invideo?$object-subrequest
-! HTML5 version
-youtube.com##.video-annotations
-
-youtube.com###actions
-
+youtube.com##ytd-comments
 youtube.com###comment-teaser
+
+! Live Chat
+youtube.com##yt-live-chat-renderer
+youtube.com##.yt-live-chat-app
+youtube.com###chat-messages
+youtube.com###chat-container
+
+! Other trash
+youtube.com##.video-annotations
+youtube.com###actions
 youtube.com###sponsor-button
 youtube.com###purchase-button
 youtube.com###ticket-shelf
-
-youtube.com##ytd-comments
