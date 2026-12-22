@@ -1,13 +1,16 @@
 ! god I hate Facebook.
 
-! Hide comment boxes and comment threads on Facebook posts
-www.facebook.com##div[aria-label^="Comment by"]
-www.facebook.com##div[aria-label^="Comment on"]
-www.facebook.com##div[aria-label^="Reply by"]
-www.facebook.com##div[aria-label^="Share"]
-www.facebook.com##div[aria-label^="React"]
+www.facebook.com##[aria-label^="Comment by"]
+www.facebook.com##[aria-label^="Comment on"]
+www.facebook.com##[aria-label^="Reply by"]
+www.facebook.com##[aria-label^="Share"]
+www.facebook.com##[aria-label^="React"]
 
 www.facebook.com##div:has-text(/^Comments$/)
+www.facebook.com##h2:has-text(/^Comments$/)
+www.facebook.com##span:has-text(/^No comments yet$/):upward(4)
+www.facebook.com##span:has-text(/^View more comments$/):upward(1)
 www.facebook.com##form[role="presentation"]
 
-www.facebook.com##div[aria-label^="See who reacted to this"]
+www.facebook.com##[aria-label="See who reacted to this"]
+
