@@ -18,3 +18,4 @@ thepeterboroughexaminer.com##.card-comment-count
 thepeterboroughexaminer.com###comments-container
 thepeterboroughexaminer.com##.epaper-link
 thepeterboroughexaminer.com##.tnt-section-shopping-and-services
+thepeterboroughexaminer.com###tncms-region-article_bottom_content
