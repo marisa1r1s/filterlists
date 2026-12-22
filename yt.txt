@@ -16,3 +16,4 @@ youtube.com###sponsor-button
 youtube.com###purchase-button
 youtube.com###ticket-shelf
 youtube.com###teaser-carousel
+youtube.com##yt-video-metadata-carousel-view-model
