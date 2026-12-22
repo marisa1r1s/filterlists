@@ -8,4 +8,4 @@ www.facebook.com##div[aria-label^="Share"]
 www.facebook.com##div:has-text(/^Comments$/)
 www.facebook.com##form[role="presentation"]
 
-www.facebook.com##div[aria-label="See who reacted to this"]
+www.facebook.com##div[aria-label^="See who reacted to this"]
